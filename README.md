@@ -1,1 +1,7 @@
-# soom-humidifier
+# 숨 — 전원 없는 자연 기화 가습기
+
+## [▶ 발표 화면 보기](https://joh211758-sudo.github.io/soom-humidifier/)
+
+위 링크를 누르면 발표 화면이 열립니다. 화살표 키나 클릭으로 장을 넘길 수 있습니다.
+
+조희수 · 디자인공학과
